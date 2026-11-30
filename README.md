@@ -1,10 +1,5 @@
-# Airbnb AI Chatbot
-Inside Airbnb 실제 데이터 + KNIME AutoML + Gemini API 기반 숙소 추천 AI 챗봇
-cd ~/Desktop/airbnb_chatbot
-cat << 'EOF' > README.md
 # Airbnb AI Advisor — 아시아 5개 도시 숙소 추천 AI 챗봇
-
-강원대학교 AI융합학과 **오픈소스프로그래밍** 기말 프로젝트입니다.
+대학교 중간대체 프로젝트입니다.
 [Inside Airbnb](https://insideairbnb.com/get-the-data/)에서 아시아 5개 인기 여행지(도쿄·방콕·싱가포르·타이베이·홍콩) 최신 데이터를 웹 크롤링으로 수집하고, PC KNIME으로 정제·시각화·AutoML 예측 모델링을 거친 뒤 **Streamlit + Gemini API(`gemini-3.8-flash`)** 대화형 챗봇으로 맞춤 숙소를 추천합니다.
 
 ## 핵심 기능
