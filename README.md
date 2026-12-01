@@ -19,6 +19,7 @@ airbnb_chatbot/
 └── data/
     ├── airbnb_raw.csv       # 크롤링 원본 통합 데이터 (15,000건)
     └── airbnb_cleaned.csv   # KNIME 정제 및 등급 부여 최종 데이터 (6,854건)
+```
 
 ## 실행 및 테스트
 1. `.streamlit/secrets.toml`에 `GEMINI_API_KEY = "YOUR_API_KEY"` 설정 (미설정 시 데이터 기반 폴백 동작)
